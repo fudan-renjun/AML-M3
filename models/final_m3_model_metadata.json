@@ -1,0 +1,23 @@
+{
+  "label_definition": "0 = non-M3 leukemia; 1 = M3 leukemia",
+  "threshold": 0.6289687689951939,
+  "features": [
+    "FIB",
+    "NEUT%",
+    "MONO%",
+    "LYM%",
+    "PT",
+    "DD",
+    "HCT",
+    "NEUT",
+    "TT",
+    "MCV",
+    "HGB",
+    "RDWCV",
+    "MCH",
+    "PLT",
+    "RBC",
+    "WBC"
+  ],
+  "note": "HCT values > 1.5 were divided by 100 before model development."
+}
